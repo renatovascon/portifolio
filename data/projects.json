@@ -1,0 +1,28 @@
+{
+    "projects": [
+        {
+            "title": "Retina Vision: Gerenciamento de Imagens de Placas de Carros e Design de Aplicação",
+            "description": " Responsável pela criação e manutenção de uma interface de gerenciamento de imagens de placas de carros para usuários externos da empresa, além de ser responsável pelo design da aplicação.",
+            "image": "https://pro.poli.usp.br/wp-content/uploads/sites/927/2022/03/retina-vision.png"
+        },
+        {
+            "title": "Gabriel Tecnologia : Gerenciamento de Imagens de Vídeo e Player Personalizado ",
+            "description": "Criou e manteve uma interface para gerenciamento de imagens de vídeo de câmeras para usuários internos. Participou do desenvolvimento de um player de vídeo personalizado com funções específicas e gerenciou pessoas para manter a organicidade do trabalho em equipe e fortalecer uma rotina coletiva produtiva.",
+            "image": "https://gabriel.com.br/wp-content/uploads/2023/01/logo_gabriel-02-1024x224.png",
+            "link": "https://gabriel.com.br/"
+        },
+        {
+            "title": "TEMPOOK: Título: Blog de Notícias e Análise de Dados Meteorológicos",
+            "description": "Responsável pela criação e aplicação de um blog de notícias, incluindo o desenvolvimento visual e APIs conectadas ao banco de dados. Também atuou na resolução de bugs e adição de funcionalidades em uma aplicação de análise de dados meteorológicos",
+            "image": "https://tempook.com/p/images/logo.svg",
+            "link": "https://tempook.com/"
+        },
+        {
+            "title": "Gestão de Clientes — Desafio em React",
+            "description": "Aplicação web desenvolvida em React para um desafio técnico, focada em manipulação e visualização de dados de clientes e vendas. Permite cadastro de clientes, autenticação, visualização de vendas em gráfico, destaques automáticos e normalização de dados vindos de uma API desorganizada. O projeto demonstra habilidades em React, UX, manipulação de dados complexos e criação de formulários dinâmicos.",
+            "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80",
+            "gitHub": "https://github.com/renatovascon/deafio_react"
+        }
+    ]
+
+}
