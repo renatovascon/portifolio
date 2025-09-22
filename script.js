@@ -17,6 +17,7 @@ async function loadAllComponents() {
   await loadComponent('hero', 'components/hero.html');
   await loadComponent('sobre', 'components/sobre.html');
   await loadComponent('projetos', 'components/projetos.html');
+  await loadComponent('tecnologias', 'components/tecnologias.html');
   await loadComponent('contato', 'components/contato.html');
   await loadComponent('footer', 'components/footer.html');
   await fetchProjects();
@@ -28,7 +29,7 @@ async function loadAllComponents() {
     emailjs.init('lCcQwa4BVXTOFOVUZ');
   }
 
-  const form = document.getElementById('form-contato');
+  const form = document.getElementById('form');
   const submitBtn = document.getElementById('contato-submit');
   const statusEl = document.getElementById('contato-status');
   form.addEventListener('submit', async function(e) {
@@ -87,10 +88,10 @@ window.addEventListener('DOMContentLoaded', loadAllComponents);
 
 function createProjectCard(project) {
   const card = document.createElement('div');
-  card.className = 'projeto-card';
+  card.className = 'card-list';
 
   const imageWrapper = document.createElement('div');
-  imageWrapper.className = 'projeto-img-wrapper';
+  imageWrapper.className = 'img-wrapper';
 
   const img = document.createElement('img');
   img.className = 'projeto-img';
@@ -105,7 +106,7 @@ function createProjectCard(project) {
   desc.textContent = project.description;
 
   const links = document.createElement('div');
-  links.className = 'projeto-links';
+  links.className = 'links';
 
   if (project.link) {
     const more = document.createElement('a');

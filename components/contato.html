@@ -1,16 +1,35 @@
 <section id="contato" class="contato fade-in">
   <div class="container">
     <h2>Contato</h2>
-    <form id="form-contato">
-      <input type="text" id="contato-nome" name="nome" placeholder="Renato Vasconcelos" required>
-      <input type="email" id="contato-email" name="email" placeholder="Seu email" required>
-      <textarea id="contato-mensagem" name="mensagem" placeholder="Sua mensagem" required></textarea>
-      <button type="submit" id="contato-submit">Enviar</button>
-      <p id="contato-status" style="margin:0.5rem 0 0; font-size:0.95rem;"></p>
-    </form>
+    <div class="wrapper">
+      <div class="card">
+        <form id="form">
+          <input type="text" id="contato-nome" name="nome" placeholder="Seu nome" required>
+          <input type="email" id="contato-email" name="email" placeholder="Seu email" required>
+          <textarea id="contato-mensagem" name="mensagem" placeholder="Sua mensagem" required></textarea>
+          <button type="submit" id="contato-submit">Enviar</button>
+          <p id="contato-status" style="margin:0.5rem 0 0; font-size:0.95rem;"></p>
+        </form>
+      </div>
+      <div class="cv">
+          <a href="/assets/cv/renato-cv.pdf" target="_blank" class="btn btn-visualizar">
+            <img src="/assets/img/cv-mini.png" alt="Miniatura do currículo" class="cv-miniatura">
+          </a>
+      </div>
+    </div>
     <div class="info-contato">
       <p>Email: dev.renato.soares@gmail.com</p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/renato-vasconcelos-a72617180/" target="_blank">Renato Vasconcelos</a></p>
+      <div>
+        <a href="https://www.linkedin.com/in/renato-vasconcelos-a72617180/" target="_blank">
+          <img src="/assets/icons/linkedin.svg" alt="LinkedIn" style="width:16px; height:16px; vertical-align:middle; margin-right:4px;">
+        </a>
+        <a href="https://github.com/renatovascon" target="_blank">
+          <img src="/assets/icons/github.svg" alt="GitHub" style="width:16px; height:16px; vertical-align:middle; margin-right:4px;">
+        </a>
+        <a href="/assets/cv/renato-cv.pdf" target="_blank" class="cv-icon">
+          <i class="fa fa-user" aria-hidden="true"></i>
+        </a>
+      </div>
     </div>
   </div>
-</section> 
+</section>

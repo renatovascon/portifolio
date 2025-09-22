@@ -1,0 +1,31 @@
+{
+  "experiences": [
+    {
+      "title": "Desenvolvedor Full Stack",
+      "company": "Retina Vision",
+      "period": "2020 - 2021",
+      "description": "Responsável pela criação e manutenção de uma interface de gerenciamento de imagens de placas de carros para usuários externos da empresa, além de ser responsável pelo design da aplicação.",
+      "image": "https://pro.poli.usp.br/wp-content/uploads/sites/927/2022/03/retina-vision.png",
+      "technologies": ["React", "Node.js", "Python", "Docker"],
+      "link": "#"
+    },
+    {
+      "title": "Desenvolvedor Frontend",
+      "company": "Gabriel Tecnologia",
+      "period": "2021 - 2023",
+      "description": "Criou e manteve uma interface para gerenciamento de imagens de vídeo de câmeras para usuários internos. Participou do desenvolvimento de um player de vídeo personalizado com funções específicas e gerenciou pessoas para manter a organicidade do trabalho em equipe.",
+      "image": "https://gabriel.com.br/wp-content/uploads/2023/01/logo_gabriel-02-1024x224.png",
+      "technologies": ["Vue.js", "JavaScript", "CSS3", "HTML5"],
+      "link": "https://gabriel.com.br/"
+    },
+    {
+      "title": "Desenvolvedor Full Stack",
+      "company": "TEMPOOK",
+      "period": "2024 - 2025",
+      "description": "Responsável pela criação e aplicação de um blog de notícias, incluindo o desenvolvimento visual e APIs conectadas ao banco de dados. Também atuou na resolução de bugs e adição de funcionalidades em uma aplicação de análise de dados meteorológicos.",
+      "image": "https://tempook.com/p/images/logo.svg",
+      "technologies": [ "Python", "PostgreSQL", "Bootstrap"],
+      "link": "https://tempook.com/"
+    }
+  ]
+}

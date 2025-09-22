@@ -1,27 +1,28 @@
 {
     "projects": [
         {
-            "title": "Retina Vision: Gerenciamento de Imagens de Placas de Carros e Design de Aplicação",
-            "description": " Responsável pela criação e manutenção de uma interface de gerenciamento de imagens de placas de carros para usuários externos da empresa, além de ser responsável pelo design da aplicação.",
-            "image": "https://pro.poli.usp.br/wp-content/uploads/sites/927/2022/03/retina-vision.png"
-        },
-        {
-            "title": "Gabriel Tecnologia : Gerenciamento de Imagens de Vídeo e Player Personalizado ",
-            "description": "Criou e manteve uma interface para gerenciamento de imagens de vídeo de câmeras para usuários internos. Participou do desenvolvimento de um player de vídeo personalizado com funções específicas e gerenciou pessoas para manter a organicidade do trabalho em equipe e fortalecer uma rotina coletiva produtiva.",
-            "image": "https://gabriel.com.br/wp-content/uploads/2023/01/logo_gabriel-02-1024x224.png",
-            "link": "https://gabriel.com.br/"
-        },
-        {
-            "title": "TEMPOOK: Título: Blog de Notícias e Análise de Dados Meteorológicos",
-            "description": "Responsável pela criação e aplicação de um blog de notícias, incluindo o desenvolvimento visual e APIs conectadas ao banco de dados. Também atuou na resolução de bugs e adição de funcionalidades em uma aplicação de análise de dados meteorológicos",
-            "image": "https://tempook.com/p/images/logo.svg",
-            "link": "https://tempook.com/"
-        },
-        {
-            "title": "Gestão de Clientes — Desafio em React",
-            "description": "Aplicação web desenvolvida em React para um desafio técnico, focada em manipulação e visualização de dados de clientes e vendas. Permite cadastro de clientes, autenticação, visualização de vendas em gráfico, destaques automáticos e normalização de dados vindos de uma API desorganizada. O projeto demonstra habilidades em React, UX, manipulação de dados complexos e criação de formulários dinâmicos.",
+            "title": "Gestão de Clientes",
+            "description": "Aplicação web desenvolvida em React para um desafio técnico, focada em manipulação e visualização de dados de clientes e vendas. Permite cadastro de clientes, autenticação, visualização de vendas em gráfico, destaques automáticos e normalização de dados vindos de uma API desorganizada.",
             "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80",
-            "gitHub": "https://github.com/renatovascon/deafio_react"
+            "technologies": ["React", "Vite", "React Router DOM", "Styled Components", "Recharts", "React Icons", "Axios", "JavaScript", "ESLint", "Prettier"],
+            "gitHub": "https://github.com/renatovascon/deafio_react",
+            "link": "https://deafio-react.vercel.app/"
+        },
+        {
+            "title": "Marvel Heroes App",
+            "description": "Marvel Heroes App é uma aplicação web que exibe uma lista de personagens do universo Marvel, permitindo ao usuário visualizar detalhes, imagens e informações relevantes de cada herói. O objetivo do projeto é demonstrar habilidades em React, manipulação de dados estáticos e criação de interfaces interativas e responsivas.",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Marvel_Logo.svg",
+            "technologies": ["React", "JavaScript", "Axios", "React Router DOM", "CSS3", "SCSS", "Marvel API", "GitHub Pages", "Create React App"],
+            "gitHub": "https://github.com/renatovascon/marvel-list-react",
+            "link": "https://renatovascon.github.io/marvel-list-react/"
+        },
+        {      
+            "title": "E-commerce Nuxt.js",
+            "description": "Desenvolvimento de uma aplicação e-commerce completa com Nuxt.js, incluindo carrinho de compras, sistema de favoritos, formulários de contato com reCAPTCHA.",
+            "image": "https://www.agenciaeplus.com.br/wp-content/uploads/2020/01/trabalharcomecommerce.jpg",
+            "technologies": ["Nuxt.js", "Vue.js", "TypeScript", "Tailwind CSS", "Pinia", "Docker", "Kubernetes", "Google Cloud Platform", "pnpm"],
+            "gitHub": "https://github.com/renatovascon/nuxt-ecommerce",
+            "link": "https://nuxt-ecommerce-38t0moh18-renatovascons-projects.vercel.app/"
         }
     ]
 

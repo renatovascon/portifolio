@@ -1,0 +1,52 @@
+.info-contato p, .info-contato a {
+  color: #222;
+  margin: 0.2rem 0;
+}
+
+/* Estilização do bloco do currículo */
+.cv {
+  display: flex;
+  flex-direction: column;
+  align-items: top;
+  gap: 1rem;
+  max-width: 400px;
+  flex: 1;
+  text-align: center;
+}
+
+/* Estilização da imagem miniatura */
+.cv-miniatura {
+  width: 100%;
+  max-width: 250px; /* Tamanho da miniatura */
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.cv-miniatura:hover {
+  transform: translateY(-5px);
+}
+
+/* Estilização dos botões de ação */
+.cv-acoes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+/* Estilos para o bloco de informações de contato */
+.info-contato {
+  display: flex;
+  align-items: baseline;
+  margin-top: 2rem;
+  text-align: center;
+  flex-direction: column;
+}
+
+@media (max-width: 800px) {
+  .cv {
+    display: none;
+  }
+}

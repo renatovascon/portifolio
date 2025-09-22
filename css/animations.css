@@ -1,0 +1,40 @@
+/* Animação para expandir a largura do texto (typewriter) */
+@keyframes typewriter {
+  from { width: 0 }
+  to { width: 80% }
+}
+
+/* Animação para o cursor piscar */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: var(--cor-terciaria); } /* Troca a cor para a do cursor */
+}
+
+/* Transições suaves ao rolar */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s, transform 0.8s;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Animações keyframes genéricas */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Animação de digitação que vai até o fim */
+@keyframes typewriter-full {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* Animação de rolagem de texto (letreiro) */
+@keyframes marquee {
+  0%   { transform: translate(0, 0); }
+  100% { transform: translate(-100%, 0); }
+}

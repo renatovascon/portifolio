@@ -1,0 +1,10 @@
+.experiencias {
+  padding: 3rem 0;
+  margin-top: 2rem;
+}
+
+.experiencias h2 {
+  color: var(--cor-terciaria);
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}

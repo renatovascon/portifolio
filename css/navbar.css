@@ -1,0 +1,125 @@
+.navbar {
+  background: #222;
+  color: #fff;
+  padding: 1rem 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  transition: background 0.3s;
+}
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s, border-bottom 0.2s;
+  border-bottom: 2px solid transparent;
+}
+.nav-links a:hover {
+  color: #00bfae;
+  border-bottom: 2px solid #00bfae;
+}
+
+/* Estilos para o botão do menu */
+.menu-toggle {
+  display: none; /* Escondido por padrão em desktop */
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001; /* Garante que fique acima de tudo */
+}
+.hamburger,
+.hamburger::before,
+.hamburger::after {
+  content: '';
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: #fff;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.hamburger::before {
+  transform: translateY(-8px);
+}
+.hamburger::after {
+  transform: translateY(5px);
+}
+/* Animação do botão para o X */
+.menu-toggle.active .hamburger {
+  background-color: transparent;
+}
+.menu-toggle.active .hamburger::before {
+  transform: translateY(0) rotate(45deg);
+}
+.menu-toggle.active .hamburger::after {
+  transform: translateY(-3px) rotate(-45deg);
+}
+
+/* Escondemos a lista de links por padrão */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Regras de responsividade para telas menores que 800px */
+@media (max-width: 800px) {
+  .navbar .container {
+    flex-direction: row; /* Volta para a linha para o logo e o botão */
+    justify-content: space-between;
+    gap: 0;
+  }
+  .menu-toggle {
+    display: block; /* Mostra o botão do menu */
+  }
+  .nav-links {
+    position: absolute;
+    top: 100%; /* Abaixo do navbar */
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background: #222;
+    padding: 1rem 0;
+    opacity: 0;
+    pointer-events: none; /* Desativa cliques quando invisível */
+    transform: translateY(-20px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  .nav-links.active {
+    opacity: 1;
+    pointer-events: auto; /* Ativa cliques quando visível */
+    transform: translateY(0);
+  }
+  .nav-links li {
+    text-align: center;
+  }
+  .nav-links a {
+    display: block;
+    padding: 0.5rem 0;
+  }
+}
